@@ -1,6 +1,6 @@
 # Investors of SPLORR!!: new art, same opportunities
 
-*Draft for December 11, 2026 (not for the post: this line). Post type: General update. Picture: itch's hosted copy of the new `03-quiet-room.png` screenshot once the page has it. Not yet approved by the user.*
+*Draft for December 11, 2026 (not for the post: this line). Post type: General update. Picture: itch's hosted copy of the new `03-quiet-room.png` screenshot once the page has it. Approved by the user December 3, 2026 ("Approve both drafts").*
 
 **Made with AI.** A human and Claude Code made this Metaphor together.
 

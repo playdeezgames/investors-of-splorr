@@ -2,7 +2,7 @@
 
 Page: https://thegrumpygamedev.itch.io/investors-of-splorr
 Jam: 1-Bit Jam 15, "Everything Has a Price" (https://itch.io/jam/1-bit-jam-15)
-Draft for the December 11, 2026 update (the CC0 re-art), not yet approved by the user. Pasted into the dashboard by an AI agent (Claude Code) through the user's Chrome; nothing here is published by the repo.
+Approved by the user December 3, 2026 ("Approve both drafts") for the December 11, 2026 update (the CC0 re-art). Pasted into the dashboard by an AI agent (Claude Code) through the user's Chrome; nothing here is published by the repo.
 External link "Latest version (GitHub Pages)": https://playdeezgames.github.io/investors-of-splorr/ (add on itch's edit page, External links).
 
 ## Short description
