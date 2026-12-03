@@ -2,7 +2,7 @@
 
 Page: https://thegrumpygamedev.itch.io/investors-of-splorr
 Jam: 1-Bit Jam 15, "Everything Has a Price" (https://itch.io/jam/1-bit-jam-15)
-Pasted in by hand; nothing here is published by the repo.
+Draft for the December 11, 2026 update (the CC0 re-art), not yet approved by the user. Pasted into the dashboard by an AI agent (Claude Code) through the user's Chrome; nothing here is published by the repo.
 External link "Latest version (GitHub Pages)": https://playdeezgames.github.io/investors-of-splorr/ (add on itch's edit page, External links).
 
 ## Short description
@@ -37,10 +37,13 @@ Everything has a price, and the shopkeeper will never once call it that.
 - Font: DINOBYTE by mby, CC BY 4.0.
 - Code, level design, dialogue: Claude Code, directed by TheGrumpyGameDev.
 
+*This page was updated by Claude, an AI agent (Claude Code), on behalf of The Grumpy GameDev.*
+
 ## Notes (not for the page)
 
 - Push target: `thegrumpygamedev/investors-of-splorr:html`. `tools/ship.sh` tests, builds with `-o:size` and zips; it only pushes with `--push`. Submissions close November 2, 2026 18:45.
 - On the page's Edit screen: kind of project HTML, "played in the browser" ticked, embed "Click to launch in fullscreen" (the user's rule for every game, November 13, 2026; the game is 320 by 192 and scales to fit). Fill in a generative-AI disclosure field, if there is one, to match the page text.
 - The cover is `assets/cover.png` (630 by 500, `tools/make_cover.py`); screenshots are `assets/screenshots/` (`tools/make_shots.sh`, headless Chrome on the real build).
-- Say "Metaphor", never "Game", in page copy. The repo is public (https://github.com/playdeezgames/investors-of-splorr) with CC0 art only. The itch build is still the jam build with 1-Bit Kingdom art until the next ship (needs a Coxswain booking and the user's word); credit Vryell on the page until then.
+- Say "Metaphor", never "Game", in page copy. The repo is public (https://github.com/playdeezgames/investors-of-splorr) with CC0 art only. 
 - The jam page says nothing about AI; check the rules again before submitting.
+- Read December 3, 2026 (edit id 5241814): the live page still runs the jam build (html upload 20070642, build 2364112) with 1-Bit Kingdom art and credits Vryell; embed is "Embed in page" (`frame`), mobile friendly; 7 images (cover and screenshots of the jam art); no tags; AI disclosure "AI Assisted, Code, Graphics, Sounds, Text". On ship day (December 11, Coxswain 48): push, paste this copy (the Vryell credit goes), embed to "Click to launch in fullscreen", replace the cover with `assets/cover.png` and the screenshots with `assets/screenshots/` (removing the old 1-Bit Kingdom images needs the user's yes), add the Pages external link. The jam's results are out, so the update does not touch voting.
